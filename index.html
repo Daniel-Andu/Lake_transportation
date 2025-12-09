@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tana Transportation | Lake Tana Boat Trips</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="navbar" class="glass">
+        <div class="logo">Tana Transportation</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#fleet">Our Fleet</a></li>
+                <li><a href="#booking">Book Ticket</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Journey Across Lake Tana</h1>
+            <p>Experience the ancient monasteries and serene waters with premium comfort.</p>
+            <a href="#booking" class="btn">Book Your Trip</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <h2 class="section-title">Discover Our Destinations</h2>
+        <div class="destinations-grid">
+            <div class="destination-card glass">
+                <h3>Gorgora</h3>
+                <p>A historic port town on the northern shore of Lake Tana.</p>
+                <span class="badge">Distant</span>
+            </div>
+            <div class="destination-card glass">
+                <h3>Kirkos</h3>
+                <p>An island monastery with ancient relics and breathtaking views.</p>
+                <span class="badge">Distant</span>
+            </div>
+            <div class="destination-card glass">
+                <h3>Daga Estifanos</h3>
+                <p>Resting place of Ethiopian Emperors, a spiritual haven.</p>
+                <span class="badge">Distant</span>
+            </div>
+            <div class="destination-card glass">
+                <h3>Zege</h3>
+                <p>Famous for the Ura Kidane Mihret monastery and coffee forests.</p>
+                <span class="badge">Near</span>
+            </div>
+            <div class="destination-card glass">
+                <h3>Deberemariyam</h3>
+                <p>Located near the outlet of the Blue Nile.</p>
+                <span class="badge">Near</span>
+            </div>
+            <div class="destination-card glass">
+                <h3>Kiburan</h3>
+                <p>Known for its church of St. Gabriel and birdlife.</p>
+                <span class="badge">Near</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet">
+        <h2 class="section-title">Our Premium Fleet</h2>
+        <div class="fleet-grid">
+            <div class="ship-card glass">
+                <img src="Tananesh2.jpg" alt="Large Ship" class="ship-image">
+                <div class="p-4">
+                    <h3>Large Ships</h3>
+                    <p>Includes: Tananesh 1, Tananesh 2, Nigat</p>
+                    <p class="text-sm">Best for distant voyages with maximum comfort.</p>
+                </div>
+            </div>
+            <div class="ship-card glass">
+                <img src="Tananesh1.jpg" alt="Small Ship" class="ship-image">
+                <div class="p-4">
+                    <h3>Small Ships</h3>
+                    <p>Agile boats for quick trips to nearby islands.</p>
+                    <p class="text-sm">Swift and affordable for short distances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking">
+        <h2 class="section-title">Book Function</h2>
+        <div class="booking-form glass">
+            <form id="ticket-form">
+                <div class="form-group">
+                    <label for="origin">Starting Place</label>
+                    <input type="text" id="origin" class="form-control" value="Taytu" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <select id="destination" class="form-control" required>
+                        <option value="" disabled selected>Select a destination</option>
+                        <!-- Options populated by JS -->
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ship-type">Ship Type</label>
+                    <select id="ship-type" class="form-control" required disabled>
+                        <option value="" disabled selected>Select ship type</option>
+                        <!-- Options populated by JS -->
+                    </select>
+                </div>
+
+                <div id="price-display">Total Price: 0 ETB</div>
+
+                <button type="submit" class="btn" style="width: 100%; margin-top: 2rem;">Confirm Ticket</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact/Footer -->
+    <footer id="contact">
+        <p>&copy; 2024 Tana Transportation. All rights reserved.</p>
+        <p>Bahir Dar, Ethiopia</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
